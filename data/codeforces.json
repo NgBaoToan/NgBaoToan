@@ -2,12 +2,12 @@
   "handle": "toan149",
   "info": {
     "handle": "toan149",
-    "rank": "specialist",
-    "rating": 1584,
-    "maxRank": "specialist",
-    "maxRating": 1584
+    "rank": "expert",
+    "rating": 1775,
+    "maxRank": "expert",
+    "maxRating": 1775
   },
-  "info_updated_at": "2026-12-22T06:43+00:00",
+  "info_updated_at": "2026-12-22T19:18+00:00",
   "history": [
     {
       "contestId": 2272,
@@ -48,7 +48,12 @@
       "contestId": 2297,
       "ratingUpdateTimeSeconds": 1797352500,
       "newRating": 1584
+    },
+    {
+      "contestId": 2304,
+      "ratingUpdateTimeSeconds": 1797960900,
+      "newRating": 1775
     }
   ],
-  "history_updated_at": "2026-12-22T06:43+00:00"
+  "history_updated_at": "2026-12-22T19:18+00:00"
 }
