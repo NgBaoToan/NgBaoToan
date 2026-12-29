@@ -2,12 +2,12 @@
   "handle": "toan149",
   "info": {
     "handle": "toan149",
-    "rank": "candidate master",
-    "rating": 2007,
-    "maxRank": "candidate master",
-    "maxRating": 2007
+    "rank": "master",
+    "rating": 2186,
+    "maxRank": "master",
+    "maxRating": 2186
   },
-  "info_updated_at": "2026-12-29T07:04+00:00",
+  "info_updated_at": "2026-12-29T19:56+00:00",
   "history": [
     {
       "contestId": 2272,
@@ -58,7 +58,12 @@
       "contestId": 2300,
       "ratingUpdateTimeSeconds": 1798303500,
       "newRating": 2007
+    },
+    {
+      "contestId": 2301,
+      "ratingUpdateTimeSeconds": 1798565700,
+      "newRating": 2186
     }
   ],
-  "history_updated_at": "2026-12-29T07:04+00:00"
+  "history_updated_at": "2026-12-29T19:56+00:00"
 }
